@@ -1,0 +1,7 @@
+.idea/
+*.iml
+tmp/
+*_old
+*_backup
+Thumbs.db
+.DS_St
